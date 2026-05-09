@@ -1,5 +1,4 @@
-# Circuit-Design
-IOT CIRCUITS
+
 # Circuit-Design
 
 Embedded systems circuit schematics and electrical analysis created using EasyEDA.
